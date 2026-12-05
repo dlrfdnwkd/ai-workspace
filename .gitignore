@@ -1,0 +1,23 @@
+# 비공개 영역 — 절대 공개 저장소에 올리지 않음
+private/
+docs/notes/*
+!docs/notes/.gitkeep
+
+# 프로젝트는 각자 독립 git 저장소
+projects/
+
+# 일회성·보관
+scratch/*
+!scratch/.gitkeep
+archive/*
+!archive/.gitkeep
+
+# 비밀값·로컬 설정
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+Thumbs.db
+desktop.ini

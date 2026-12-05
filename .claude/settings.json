@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "C:/"
+    ],
+    "deny": [
+      "Read(//c/**/*.mp4)",
+      "Read(//c/**/*.MP4)",
+      "Read(//c/**/*.mkv)",
+      "Read(//c/**/*.MKV)",
+      "Read(//c/**/*.avi)",
+      "Read(//c/**/*.AVI)",
+      "Read(//c/**/*.mov)",
+      "Read(//c/**/*.MOV)",
+      "Read(//c/**/*.wmv)",
+      "Read(//c/**/*.WMV)",
+      "Read(//c/**/*.flv)",
+      "Read(//c/**/*.webm)",
+      "Read(//c/**/*.m4v)",
+      "Read(//c/**/*.mpg)",
+      "Read(//c/**/*.mpeg)",
+      "Read(//c/**/*.m2ts)",
+      "Read(//c/**/*.3gp)"
+    ]
+  }
+}
