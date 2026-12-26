@@ -1,2 +1,4 @@
 *.md text eol=lf
 *.json text eol=lf
+.githooks/* text eol=lf
+*.py text eol=lf
