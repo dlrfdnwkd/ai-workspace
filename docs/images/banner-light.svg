@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 180" role="img" aria-label="AI Workspace. AI 도구를 바꿔도 파일만 읽고 이어서. Codex · Claude Code · Gemini CLI" font-family="Pretendard,'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef4ff"/><stop offset="1" stop-color="#dfeafe"/></linearGradient></defs>
+<rect width="860" height="180" rx="16" fill="url(#g)"/>
+<rect x="40" y="40" width="38" height="5" rx="2.5" fill="#0f9f7a"/>
+<text x="39" y="84" font-size="33" font-weight="800" text-anchor="start" fill="#12233f">AI Workspace</text>
+<text x="40" y="116" font-size="18" font-weight="600" text-anchor="start" fill="#12233f">AI 도구를 바꿔도 파일만 읽고 이어서</text>
+<text x="40" y="144" font-size="15" font-weight="400" text-anchor="start" fill="#4a5d7e">Codex · Claude Code · Gemini CLI</text>
+<rect x="630" y="26" width="120" height="36" rx="8" fill="#ffffff" stroke="#b6c9ea" stroke-width="2"/><text x="690.0" y="49.0" font-size="14" font-weight="700" text-anchor="middle" fill="#12233f">AGENTS.md</text><path d="M690 62V84M690 84H596V104M690 84V104M690 84H784V104" fill="none" stroke="#b6c9ea" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="554" y="104" width="84" height="32" rx="8" fill="#5b86d6"/><text x="596" y="125" font-size="13.5" font-weight="700" text-anchor="middle" fill="#ffffff">Codex</text><rect x="648" y="104" width="84" height="32" rx="8" fill="#d97757"/><text x="690" y="125" font-size="13.5" font-weight="700" text-anchor="middle" fill="#ffffff">Claude</text><rect x="742" y="104" width="84" height="32" rx="8" fill="#0f9f7a"/><text x="784" y="125" font-size="13.5" font-weight="700" text-anchor="middle" fill="#ffffff">Gemini</text>
+</svg>
