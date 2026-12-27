@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg">
+  <img src="docs/images/banner-light.svg" alt="AI Workspace. AI 도구를 바꿔도 파일만 읽고 이어서. Codex · Claude Code · Gemini CLI" width="100%">
+</picture>
+
 # AI Workspace
 
 여러 AI 코딩 도구(Codex, Claude Code, Gemini CLI)로 개인 프로젝트들을 진행하는 작업 공간의 **구조와 규칙**이다.
